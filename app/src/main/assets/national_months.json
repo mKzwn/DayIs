@@ -1,0 +1,869 @@
+[
+  {
+    "id": "month_01_hobby",
+    "name": "National Hobby Month",
+    "month": 1,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "🎨",
+    "foundedYear": "1989",
+    "founderOrSponsor": "Craft & Hobby Association",
+    "description": "Dedicated to discovering a brand-new creative pastime or dusting off a beloved hobby during cozy winter evenings.",
+    "history": "Established by the Hobby Industry Association (now the Association for Creative Industries) to encourage lifelong learning, hands-on creativity, and mindful relaxation after the busy holiday rush.",
+    "celebrationIdeas": [
+      "Pick one hobby you've always wanted to try—like sketching, knitting, coding, or sourdough baking—and spend 30 minutes starting.",
+      "Organize your hobby supplies and set a fun small project goal for January.",
+      "Invite a friend to swap hobbies for an afternoon and teach each other the basics."
+    ]
+  },
+  {
+    "id": "month_01_soup",
+    "name": "National Soup Month",
+    "month": 1,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍲",
+    "foundedYear": "1986",
+    "founderOrSponsor": "Campbell Soup Company & Culinary Groups",
+    "description": "Warms up the coldest month of the year with simmering pots of homemade chowder, ramen, chili, lentil, and chicken noodle soup.",
+    "history": "Launched in 1986 with sponsorship from the Campbell Soup Company, January naturally became National Soup Month—celebrating humanity's oldest comfort food during peak winter.",
+    "celebrationIdeas": [
+      "Simmer a new soup recipe from scratch each weekend in January.",
+      "Host a cozy 'soup swap' with friends where everyone brings jars to trade.",
+      "Donate canned hearty soups to a local winter food drive."
+    ]
+  },
+  {
+    "id": "month_01_mentoring",
+    "name": "National Mentoring Month",
+    "month": 1,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🤝",
+    "foundedYear": "2002",
+    "founderOrSponsor": "MENTOR & Harvard T.H. Chan School of Public Health",
+    "description": "Highlights the life-changing power of supportive mentors in schools, youth programs, and careers across the country.",
+    "history": "Launched in 2002 by MENTOR and the Harvard T.H. Chan School of Public Health, and backed annually by U.S. presidential proclamations, National Mentoring Month celebrates mentors and encourages new volunteers.",
+    "celebrationIdeas": [
+      "Send a heartfelt thank-you message to a mentor who shaped your path.",
+      "Offer 30 minutes of career or study advice to a student or junior colleague.",
+      "Look into volunteering with Big Brothers Big Sisters or a local youth mentoring program."
+    ]
+  },
+  {
+    "id": "month_01_blood_donor",
+    "name": "National Blood Donor Month",
+    "month": 1,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🩸",
+    "foundedYear": "1970",
+    "founderOrSponsor": "President Richard Nixon & American Red Cross",
+    "description": "Honors voluntary blood donors and raises awareness during winter months when severe weather and seasonal illness often cause shortages.",
+    "history": "Proclaimed by President Richard Nixon in December 1969 (first observed January 1970) in partnership with blood banks and the American Red Cross to keep life-saving hospital supplies steady each winter.",
+    "celebrationIdeas": [
+      "Schedule a blood or platelet donation if you're eligible.",
+      "Encourage friends or coworkers to join a neighborhood blood drive.",
+      "Thank healthcare and phlebotomy staff who make safe blood donation possible."
+    ]
+  },
+  {
+    "id": "month_01_hot_tea",
+    "name": "National Hot Tea Month",
+    "month": 1,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍵",
+    "foundedYear": "1950",
+    "founderOrSponsor": "Tea Council of the USA",
+    "description": "Celebrates soothing mugs of black, green, oolong, white, matcha, and herbal teas all January long.",
+    "history": "Sponsored by the Tea Council of the USA since the mid-20th century to spotlight tea's rich global heritage and calming winter ritual.",
+    "celebrationIdeas": [
+      "Sample a loose-leaf tea variety you've never brewed before, like genmaicha or rooibos.",
+      "Host a cozy afternoon tea break with scones or shortbread.",
+      "Learn proper steeping temperatures for delicate green vs. bold black teas."
+    ]
+  },
+  {
+    "id": "month_02_black_history",
+    "name": "National Black History Month",
+    "month": 2,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "✊",
+    "foundedYear": "1926 (Week) / 1976 (Month)",
+    "founderOrSponsor": "Dr. Carter G. Woodson & U.S. Presidential Proclamation",
+    "description": "Honors the profound achievements, resilience, culture, scientific breakthroughs, and history of African Americans.",
+    "history": "Historian Dr. Carter G. Woodson established Negro History Week in February 1926 (chosen to encompass the birthdays of Abraham Lincoln and Frederick Douglass). In 1976, President Gerald Ford officially recognized Black History Month nationwide.",
+    "celebrationIdeas": [
+      "Read a book or biography by a Black author, historian, or scientist.",
+      "Support Black-owned bookstores, restaurants, and local small businesses.",
+      "Visit a local Black history museum or virtual exhibit from the Smithsonian NMAAHC."
+    ]
+  },
+  {
+    "id": "month_02_heart",
+    "name": "American Heart Month",
+    "month": 2,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "❤️",
+    "foundedYear": "1964",
+    "founderOrSponsor": "President Lyndon B. Johnson & American Heart Association",
+    "description": "Raises awareness for cardiovascular health, heart-healthy nutrition, daily movement, and CPR readiness.",
+    "history": "Proclaimed by President Lyndon B. Johnson in February 1964—just nine years after suffering a heart attack himself—in partnership with the American Heart Association.",
+    "celebrationIdeas": [
+      "Take a brisk 30-minute walk most days of February.",
+      "Cook a heart-healthy Mediterranean meal rich in leafy greens, beans, and olive oil.",
+      "Watch a 2-minute hands-only CPR refresher video."
+    ]
+  },
+  {
+    "id": "month_02_library_lovers",
+    "name": "National Library Lovers' Month",
+    "month": 2,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "📚",
+    "foundedYear": "2006",
+    "founderOrSponsor": "Friends & Foundations of California Libraries",
+    "description": "Celebrates public, school, and academic libraries as welcoming hubs of free knowledge, imagination, and community.",
+    "history": "Founded in 2006 by Friends and Foundations of California Libraries to rally appreciation and local support for librarians and public library programs.",
+    "celebrationIdeas": [
+      "Visit your local public library and check out a book, audiobook, or museum pass.",
+      "Leave a thank-you note for your neighborhood librarians.",
+      "Explore free digital perks on your library card like Libby, Kanopy, or workshops."
+    ]
+  },
+  {
+    "id": "month_02_snack_food",
+    "name": "National Snack Food Month",
+    "month": 2,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🥨",
+    "foundedYear": "1989",
+    "founderOrSponsor": "SNAC International (Snack Food Association)",
+    "description": "Celebrates crunchy, savory, and sweet bites—from kettle chips and pretzels to homemade trail mix and popcorn—right alongside Big Game watch parties.",
+    "history": "Established in 1989 by the Snack Food Association (now SNAC International) and the National Potato Promotion Board to boost winter snacking during February.",
+    "celebrationIdeas": [
+      "Make a homemade snack board with roasted nuts, pretzels, dips, and crisp veggies.",
+      "Try an international snack box from a local world market.",
+      "Experiment with stovetop popcorn seasonings like nutritional yeast or cinnamon sugar."
+    ]
+  },
+  {
+    "id": "month_03_womens_history",
+    "name": "National Women's History Month",
+    "month": 3,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "💜",
+    "foundedYear": "1980 (Week) / 1987 (Month)",
+    "founderOrSponsor": "National Women's History Project & U.S. Congress",
+    "description": "Celebrates the vital contributions of women to history, science, arts, leadership, and everyday communities.",
+    "history": "Growing out of a 1978 Sonoma County, California school celebration around International Women's Day, President Jimmy Carter proclaimed Women's History Week in 1980, and Congress expanded it to the full month of March in 1987.",
+    "celebrationIdeas": [
+      "Read about an unsung female pioneer in science, engineering, or literature.",
+      "Support a woman-owned small business or creator in your community.",
+      "Thank a woman who has inspired or mentored you."
+    ]
+  },
+  {
+    "id": "month_03_craft",
+    "name": "National Craft Month",
+    "month": 3,
+    "observanceType": "SPONSORED_DAY",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "🧶",
+    "foundedYear": "1994",
+    "founderOrSponsor": "Craft & Hobby Association",
+    "description": "Encourages hands-on making—crochet, pottery, woodcraft, origami, scrapbooking, and DIY decor—all March long.",
+    "history": "Launched by the Craft & Hobby Association in 1994 to celebrate the therapeutic and joyful benefits of crafting with your hands.",
+    "celebrationIdeas": [
+      "Start a beginner craft kit like embroidery, watercolor, or air-dry clay.",
+      "Make a handmade birthday card or gift for someone special.",
+      "Attend a local craft workshop or makers' market."
+    ]
+  },
+  {
+    "id": "month_03_nutrition",
+    "name": "National Nutrition Month",
+    "month": 3,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🥗",
+    "foundedYear": "1973 (Week) / 1980 (Month)",
+    "founderOrSponsor": "Academy of Nutrition and Dietetics",
+    "description": "Promotes balanced eating habits, mindful cooking, and enjoying colorful whole foods.",
+    "history": "Started as National Nutrition Week in 1973 by the American Dietetic Association (now the Academy of Nutrition and Dietetics) and expanded to the entire month of March in 1980.",
+    "celebrationIdeas": [
+      "Try cooking with one new colorful vegetable or whole grain each week.",
+      "Prep a vibrant rainbow salad or grain bowl for weekday lunches.",
+      "Stay hydrated by keeping a reusable water bottle at your desk."
+    ]
+  },
+  {
+    "id": "month_03_irish_heritage",
+    "name": "Irish-American Heritage Month",
+    "month": 3,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "☘️",
+    "foundedYear": "1991",
+    "founderOrSponsor": "U.S. Congress & Presidential Proclamation",
+    "description": "Honors the stories, literature, music, and civic contributions of millions of Irish immigrants and their descendants in the United States.",
+    "history": "First proclaimed by Congress and President George H. W. Bush in March 1991 to coincide with St. Patrick's Day and celebrate Irish-American cultural heritage.",
+    "celebrationIdeas": [
+      "Bake traditional Irish soda bread or simmer a hearty Irish stew.",
+      "Listen to traditional Irish folk music or read a poem by W.B. Yeats or Seamus Heaney.",
+      "Learn about local Irish-American historical landmarks in your city."
+    ]
+  },
+  {
+    "id": "month_04_poetry",
+    "name": "National Poetry Month",
+    "month": 4,
+    "observanceType": "SPONSORED_DAY",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "📜",
+    "foundedYear": "1996",
+    "founderOrSponsor": "Academy of American Poets",
+    "description": "The largest literary celebration in the world, spotlighting poets, spoken word, haiku, and the beauty of language.",
+    "history": "Inaugurated in April 1996 by the Academy of American Poets—inspired by Black History Month and Women's History Month—bringing poetry into classrooms, bookstores, and public transit nationwide.",
+    "celebrationIdeas": [
+      "Read one short poem every morning with your coffee.",
+      "Carry a favorite poem in your pocket for Poem in Your Pocket Day.",
+      "Try writing a simple haiku or blackout poem from an old magazine page."
+    ]
+  },
+  {
+    "id": "month_04_earth",
+    "name": "Earth Month",
+    "month": 4,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🌍",
+    "foundedYear": "1970 (Earth Day Expansion)",
+    "founderOrSponsor": "Global Environmental Organizations",
+    "description": "Expands Earth Day (April 22) into a full month of sustainability, planting trees, reducing waste, and protecting wildlife.",
+    "history": "Growing organically from the first Earth Day on April 22, 1970, schools, cities, and environmental groups celebrate all of April with cleanups, tree plantings, and climate education.",
+    "celebrationIdeas": [
+      "Join a neighborhood park, creek, or beach cleanup.",
+      "Start composting kitchen scraps or plant native pollinator flowers.",
+      "Switch to reusable totes, bottles, and energy-saving habits all month."
+    ]
+  },
+  {
+    "id": "month_04_volunteer",
+    "name": "National Volunteer Month",
+    "month": 4,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🤲",
+    "foundedYear": "1991",
+    "founderOrSponsor": "Points of Light Foundation & Presidential Proclamation",
+    "description": "Recognizes everyday volunteers who strengthen neighborhoods, schools, shelters, and nonprofits through generous service.",
+    "history": "Expanded from National Volunteer Week (established 1974) as part of President George H. W. Bush's 1991 '1,000 Points of Light' initiative celebrating civic volunteering.",
+    "celebrationIdeas": [
+      "Sign up for a 2-hour volunteer shift at a food bank, library, or animal shelter.",
+      "Thank a volunteer coach, PTA parent, or community organizer.",
+      "Organize a quick neighborhood park tidy-up with friends."
+    ]
+  },
+  {
+    "id": "month_04_financial_literacy",
+    "name": "National Financial Literacy Month",
+    "month": 4,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "💰",
+    "foundedYear": "2004",
+    "founderOrSponsor": "U.S. Senate Resolution & Jump$tart Coalition",
+    "description": "Encourages building healthy money habits, budgeting, saving, and demystifying personal finance right around tax season.",
+    "history": "Evolving from Youth Financial Literacy Day by the National Endowment for Financial Education, the U.S. Senate officially designated April as Financial Literacy Month in 2004.",
+    "celebrationIdeas": [
+      "Review recurring subscriptions and cancel any you no longer use.",
+      "Automate a small transfer into an emergency or vacation savings fund.",
+      "Read one clear personal finance article or book chapter."
+    ]
+  },
+  {
+    "id": "month_05_mental_health",
+    "name": "National Mental Health Awareness Month",
+    "month": 5,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "💚",
+    "foundedYear": "1949",
+    "founderOrSponsor": "Mental Health America (MHA)",
+    "description": "Reduces stigma around mental health, promotes compassionate listening, and highlights practical wellness resources.",
+    "history": "Established in May 1949 by Mental Health America (then the National Association for Mental Health) and observed annually across communities, schools, and workplaces with green awareness ribbons.",
+    "celebrationIdeas": [
+      "Check in genuinely with two friends—ask how they're really doing.",
+      "Protect 15 minutes of daily screen-free rest, journaling, or walking.",
+      "Share free mental health support resources openly."
+    ]
+  },
+  {
+    "id": "month_05_aapi_heritage",
+    "name": "Asian American & Pacific Islander Heritage Month",
+    "month": 5,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🏮",
+    "foundedYear": "1978 (Week) / 1990 (Month)",
+    "founderOrSponsor": "Jeanie Jew, Rep. Frank Horton & U.S. Congress",
+    "description": "Honors the diverse histories, art, cuisine, innovation, and contributions of Asian Americans, Native Hawaiians, and Pacific Islanders.",
+    "history": "May was chosen to commemorate both the arrival of the first Japanese immigrants to the U.S. (May 7, 1843) and the completion of the Transcontinental Railroad (May 10, 1869), built largely by Chinese workers. Congress made the full month permanent in 1992.",
+    "celebrationIdeas": [
+      "Support AAPI-owned restaurants, bakeries, artists, and bookstores.",
+      "Watch a film or read a novel by an Asian American or Pacific Islander creator.",
+      "Explore AAPI historical stories through PBS or Smithsonian collections."
+    ]
+  },
+  {
+    "id": "month_05_military",
+    "name": "National Military Appreciation Month",
+    "month": 5,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🎖️",
+    "foundedYear": "1999",
+    "founderOrSponsor": "Senator John McCain & U.S. Congress",
+    "description": "Honors active-duty service members, reservists, veterans, and military families—spanning Loyalty Day, Military Spouse Appreciation Day, Armed Forces Day, and Memorial Day.",
+    "history": "Championed by Senator John McCain and passed by Congress in 1999 to dedicate the entire month of May to recognizing the sacrifices of U.S. military members and their families.",
+    "celebrationIdeas": [
+      "Write a note of thanks or send a care package through a veterans support group.",
+      "Thank a military spouse or service member in your neighborhood.",
+      "Attend a local Memorial Day ceremony."
+    ]
+  },
+  {
+    "id": "month_05_strawberry",
+    "name": "National Strawberry Month",
+    "month": 5,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍓",
+    "foundedYear": "Annual Agricultural Observance",
+    "founderOrSponsor": "Berry Growers & Food Registries",
+    "description": "Celebrates sweet, sun-ripened spring strawberries at peak harvest in shortcakes, jams, smoothies, and salads.",
+    "history": "Timed with peak spring berry harvests across the U.S., National Strawberry Month has long been celebrated by local strawberry festivals and farmers' markets.",
+    "celebrationIdeas": [
+      "Visit a local U-pick strawberry farm or farmers' market.",
+      "Make classic homemade strawberry shortcake with freshly whipped cream.",
+      "Toss sliced strawberries with spinach, toasted pecans, and balsamic glaze."
+    ]
+  },
+  {
+    "id": "month_06_pride",
+    "name": "LGBTQIA+ Pride Month",
+    "month": 6,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🏳️‍🌈",
+    "foundedYear": "1970 (First Pride Marches) / 1999 (Proclamation)",
+    "founderOrSponsor": "Stonewall Commemoration Organizers",
+    "description": "Celebrates LGBTQIA+ identity, love, history, creativity, and equal rights with parades, community festivals, and art worldwide.",
+    "history": "June honors the June 28, 1969 Stonewall Uprising in New York City—a pivotal catalyst for modern LGBTQ+ civil rights. The first Pride marches took place in June 1970 in NYC, Chicago, Los Angeles, and San Francisco.",
+    "celebrationIdeas": [
+      "Attend a local Pride parade, market, or community concert.",
+      "Read a book or watch a documentary exploring LGBTQ+ history.",
+      "Support LGBTQ+-owned businesses or youth community centers."
+    ]
+  },
+  {
+    "id": "month_06_great_outdoors",
+    "name": "National Great Outdoors Month",
+    "month": 6,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🏕️",
+    "foundedYear": "1998 (Week) / 2004 (Month)",
+    "founderOrSponsor": "American Recreation Coalition & Presidential Proclamation",
+    "description": "Invites everyone to explore national parks, trails, lakes, campgrounds, and backyard nature as summer begins.",
+    "history": "Expanded from Great Outdoors Week (1998) to a full presidentially proclaimed month in 2004 to promote outdoor recreation, stewardship, and healthy active living.",
+    "celebrationIdeas": [
+      "Hike a new trail or visit a state or national park you've never seen.",
+      "Pitch a tent for an overnight campout—or stargaze on a blanket in your yard.",
+      "Practice Leave No Trace principles on every outdoor trip."
+    ]
+  },
+  {
+    "id": "month_06_pollinators",
+    "name": "National Pollinators Month",
+    "month": 6,
+    "observanceType": "SPONSORED_DAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🐝",
+    "foundedYear": "2007 (Pollinator Week → Month)",
+    "founderOrSponsor": "Pollinator Partnership & U.S. Senate",
+    "description": "Spotlights bees, butterflies, hummingbirds, and bats that pollinate over 75% of flowering plants and one-third of our food crops.",
+    "history": "Growing from unanimous U.S. Senate approval of National Pollinator Week in 2007 championed by Pollinator Partnership, June now celebrates pollinator gardens across the continent.",
+    "celebrationIdeas": [
+      "Plant native lavender, milkweed, coneflowers, or sunflowers on a porch or yard.",
+      "Set out a shallow bee-watering dish with clean pebbles and fresh water.",
+      "Buy raw honey from a local beekeeper at your farmers' market."
+    ]
+  },
+  {
+    "id": "month_06_candy",
+    "name": "National Candy Month",
+    "month": 6,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍬",
+    "foundedYear": "1974",
+    "founderOrSponsor": "National Confectioners Association",
+    "description": "Celebrates classic confections, artisan chocolatiers, and boardwalk taffy shops all summer kickoff long.",
+    "history": "Founded and sponsored by the National Confectioners Association in 1974 to celebrate American candy-making heritage and small independent sweet shops.",
+    "celebrationIdeas": [
+      "Visit an old-fashioned neighborhood candy store or local chocolatier.",
+      "Share a nostalgic childhood candy favorite with friends.",
+      "Try making quick homemade fudge or honey brittle."
+    ]
+  },
+  {
+    "id": "month_07_ice_cream",
+    "name": "National Ice Cream Month",
+    "month": 7,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍦",
+    "foundedYear": "1984",
+    "founderOrSponsor": "International Dairy Foods Association & President Reagan",
+    "description": "A whole month devoted to scoops, waffle cones, gelato, sorbet, and sundaes at peak summer heat.",
+    "history": "Proclaimed by President Ronald Reagan in 1984 via Presidential Proclamation 5219 alongside National Ice Cream Day (3rd Sunday of July) following advocacy by the International Dairy Foods Association.",
+    "celebrationIdeas": [
+      "Try a different local scoop shop or seasonal fruit sorbet each weekend.",
+      "Host a backyard make-your-own sundae bar.",
+      "Make easy no-churn vanilla bean or berry ice cream at home."
+    ]
+  },
+  {
+    "id": "month_07_picnic",
+    "name": "National Picnic Month",
+    "month": 7,
+    "observanceType": "SPONSORED_DAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🧺",
+    "foundedYear": "1952",
+    "founderOrSponsor": "American Bakers Association",
+    "description": "Encourages packing a basket, spreading a blanket under shade trees, and sharing unhurried summer meals outdoors.",
+    "history": "Launched in July 1952 by the American Bakers Association ('July Is Picnic Month')—sparking decades of nostalgic checkered-blanket summer gatherings.",
+    "celebrationIdeas": [
+      "Pack sandwiches, chilled watermelon, and lemonade for a sunset park picnic.",
+      "Bring a Frisbee, deck of cards, or speaker for an afternoon lawn hangout.",
+      "Try an indoor living-room picnic if summer heat or rain strikes."
+    ]
+  },
+  {
+    "id": "month_07_watercolor",
+    "name": "World Watercolor Month",
+    "month": 7,
+    "observanceType": "SPONSORED_DAY",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "🎨",
+    "foundedYear": "2016",
+    "founderOrSponsor": "Charlie O'Shields (Doodlewash) & National Day Calendar",
+    "description": "A global creative challenge inviting artists and beginners to paint with watercolors throughout July while raising art-supply funds for children.",
+    "history": "Founded and registered in 2016 by Doodlewash creator Charlie O'Shields through National Day Calendar in partnership with The Dreaming Zebra Foundation to bring art supplies to underprivileged youth.",
+    "celebrationIdeas": [
+      "Grab an inexpensive watercolor pan set and paint a quick 10-minute sunset.",
+      "Try a playful wet-on-wet color blending exercise.",
+      "Gift a starter watercolor set to a kid or donate art supplies to a local school."
+    ]
+  },
+  {
+    "id": "month_07_disability_pride",
+    "name": "Disability Pride Month",
+    "month": 7,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "♿",
+    "foundedYear": "1990 (ADA) / 2015 (NYC Official)",
+    "founderOrSponsor": "Disability Rights Advocates",
+    "description": "Celebrates disabled people, disability culture, accessibility, and the anniversary of the Americans with Disabilities Act (July 26, 1990).",
+    "history": "Timed to honor the signing of the landmark Americans with Disabilities Act (ADA) on July 26, 1990, with Boston hosting the first Disability Pride Day that same year and cities nationwide formally recognizing July as Disability Pride Month.",
+    "celebrationIdeas": [
+      "Read a memoir or watch a film (like Crip Camp) created by disabled storytellers.",
+      "Check that your own digital posts include helpful alt text and captions.",
+      "Support disability-led organizations and accessible local businesses."
+    ]
+  },
+  {
+    "id": "month_08_wellness",
+    "name": "National Wellness Month",
+    "month": 8,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🧘",
+    "foundedYear": "2018",
+    "founderOrSponsor": "Live Love Spa (via National Day Calendar)",
+    "description": "Focuses on self-care, stress relief, hydration, sleep, and building sustainable healthy routines before autumn arrives.",
+    "history": "Founded and registered in 2018 by Live Love Spa through National Day Calendar, quickly becoming one of August's most popular mindfulness and wellness campaigns.",
+    "celebrationIdeas": [
+      "Commit to one tiny wellness habit for 30 days—like a 15-minute morning stretch.",
+      "Set a relaxing wind-down alarm 30 minutes before bed.",
+      "Try a new movement class, swim, or peaceful evening walk."
+    ]
+  },
+  {
+    "id": "month_08_dog",
+    "name": "National Dog Month",
+    "month": 8,
+    "observanceType": "SPONSORED_DAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🐕",
+    "foundedYear": "2020",
+    "founderOrSponsor": "Milk-Bone & Animal Welfare Partners",
+    "description": "Celebrates our loyal canine best friends all month long—leading up to National Dog Day on August 26!",
+    "history": "Launched in 2020 by pet brand Milk-Bone alongside rescue organizations to celebrate dogs' unconditional joy and support shelter adoption and service dog training.",
+    "celebrationIdeas": [
+      "Explore a new dog-friendly park, beach, or patio with your pup.",
+      "Make frozen peanut-butter-and-banana dog treats to beat August heat.",
+      "Donate food, towels, or toys to your local animal rescue."
+    ]
+  },
+  {
+    "id": "month_08_sandwich",
+    "name": "National Sandwich Month",
+    "month": 8,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🥪",
+    "foundedYear": "1952",
+    "founderOrSponsor": "Wheat Flour Institute",
+    "description": "Celebrates every stacked masterpiece between slices of bread—from heirloom tomato BLTs to Vietnamese banh mi and Cuban presses.",
+    "history": "Established in 1952 by the Wheat Flour Institute during August's peak tomato harvest and back-to-school lunch season.",
+    "celebrationIdeas": [
+      "Make a peak-summer heirloom tomato sandwich with toasted bread, mayo, and flaky salt.",
+      "Try a classic sandwich from another cuisine—banh mi, shawarma, or panini.",
+      "Support an independent neighborhood deli."
+    ]
+  },
+  {
+    "id": "month_08_family_fun",
+    "name": "Family Fun Month",
+    "month": 8,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "FUN_AND_QUIRKY",
+    "emoji": "🎡",
+    "foundedYear": "1990s",
+    "founderOrSponsor": "Family & Recreation Advocates",
+    "description": "Encourages squeezing in playful memories—board games, mini golf, ice cream runs, and backyard movies—before summer wraps up.",
+    "history": "Celebrated every August since the 1990s as a cheerful reminder to pause busy schedules and spend unhurried, playful time with the people you call family.",
+    "celebrationIdeas": [
+      "Plan an unplugged board game or trivia night with snacks.",
+      "Go mini golfing, bowling, or visit a local county fair.",
+      "Create a summer photo album of favorite memories from the year."
+    ]
+  },
+  {
+    "id": "month_09_hispanic_heritage",
+    "name": "National Hispanic Heritage Month",
+    "month": 9,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🎉",
+    "foundedYear": "1968 (Week) / 1988 (Month)",
+    "founderOrSponsor": "President Lyndon B. Johnson & U.S. Congress",
+    "description": "Celebrates the rich histories, languages, music, art, and contributions of Hispanic and Latino Americans (Sept 15 – Oct 15).",
+    "history": "Established as a week by President Lyndon B. Johnson in 1968 and expanded to 30 days (September 15 – October 15) by President Ronald Reagan in 1988—opening on September 15 to honor the independence anniversaries of Costa Rica, El Salvador, Guatemala, Honduras, and Nicaragua.",
+    "celebrationIdeas": [
+      "Support Latino- and Hispanic-owned restaurants, bakeries, and small businesses.",
+      "Explore literature, music, or cinema from across Latin America and Spain.",
+      "Attend a local Hispanic Heritage cultural festival or museum exhibit."
+    ]
+  },
+  {
+    "id": "month_09_self_care",
+    "name": "Self-Care Awareness Month",
+    "month": 9,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🌿",
+    "foundedYear": "2017",
+    "founderOrSponsor": "National Day Calendar Registrar & Wellness Advocates",
+    "description": "Reminds everyone as busy autumn routines kick in that caring for your body, mind, and boundaries isn't selfish—it's essential.",
+    "history": "Registered and promoted widely on National Day Calendar starting in the late 2010s to make sustainable everyday self-care approachable for everyone.",
+    "celebrationIdeas": [
+      "Schedule one non-negotiable relaxing evening for yourself this week.",
+      "Say a polite 'no' to one draining non-essential obligation.",
+      "Spend time outdoors without headphones to reset your mind."
+    ]
+  },
+  {
+    "id": "month_09_library_card",
+    "name": "Library Card Sign-Up Month",
+    "month": 9,
+    "observanceType": "SPONSORED_DAY",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "🪪",
+    "foundedYear": "1987",
+    "founderOrSponsor": "American Library Association (ALA)",
+    "description": "Encourages kids and adults everywhere to get—and actively use—their free public library card as the school year begins.",
+    "history": "Launched in 1987 by the American Library Association in response to a call that every child should own a library card—now celebrating free access to books, audiobooks, tools, and classes.",
+    "celebrationIdeas": [
+      "Sign up for or renew your public library card if it's expired.",
+      "Download the Libby or Hoopla app to borrow free ebooks and audiobooks.",
+      "Bring a friend or kid on a fun library discovery trip."
+    ]
+  },
+  {
+    "id": "month_09_preparedness",
+    "name": "National Preparedness Month",
+    "month": 9,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🎒",
+    "foundedYear": "2004",
+    "founderOrSponsor": "FEMA (Ready.gov)",
+    "description": "Encourages households to check emergency kits, family communication plans, and seasonal weather readiness.",
+    "history": "Launched by FEMA's Ready Campaign in September 2004 to empower families and communities to stay resilient before storms, power outages, or emergencies strike.",
+    "celebrationIdeas": [
+      "Check batteries in flashlights, smoke alarms, and carbon monoxide detectors.",
+      "Stash extra bottled water, a power bank, and basic first-aid items in an easy-to-grab kit.",
+      "Confirm emergency contact info with family members."
+    ]
+  },
+  {
+    "id": "month_10_pizza",
+    "name": "National Pizza Month",
+    "month": 10,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🍕",
+    "foundedYear": "1984",
+    "founderOrSponsor": "Gerry Durnell (Pizza Today Magazine)",
+    "description": "Thirty-one glorious days celebrating wood-fired Neapolitan, crispy New York slices, Detroit square pies, and cozy homemade pizza nights.",
+    "history": "Created in October 1984 by Gerry Durnell, publisher of Pizza Today magazine, and officially recognized in the Congressional Record in 1987—becoming one of America's most beloved food months.",
+    "celebrationIdeas": [
+      "Try an independent neighborhood pizzeria you've never visited before.",
+      "Make homemade pizza dough from scratch and host a toppings bar.",
+      "Sample a regional style—like crispy tavern-cut or thick Detroit pan pizza."
+    ]
+  },
+  {
+    "id": "month_10_breast_cancer",
+    "name": "Breast Cancer Awareness Month",
+    "month": 10,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🎀",
+    "foundedYear": "1985",
+    "founderOrSponsor": "American Cancer Society & Imperial Chemical Industries",
+    "description": "Raises global awareness for early detection, screenings, compassionate patient support, and life-saving cancer research.",
+    "history": "Began in October 1985 as a week-long partnership between the American Cancer Society and pharmaceutical division ICI (later AstraZeneca) with former First Lady Betty Ford helping champion open public awareness.",
+    "celebrationIdeas": [
+      "Schedule routine preventive health screenings and remind loved ones to do the same.",
+      "Support a reputable breast cancer research or patient-assistance organization.",
+      "Check in with a friend or survivor with warmth and encouragement."
+    ]
+  },
+  {
+    "id": "month_10_book",
+    "name": "National Book Month",
+    "month": 10,
+    "observanceType": "SPONSORED_DAY",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "📖",
+    "foundedYear": "2003",
+    "founderOrSponsor": "National Book Foundation",
+    "description": "Celebrates readers, authors, independent bookstores, and the National Book Awards shortlist announced every October.",
+    "history": "Established in 2003 by the National Book Foundation to highlight the joy of reading across fiction, nonfiction, poetry, and translated literature.",
+    "celebrationIdeas": [
+      "Browse the National Book Award finalists and pick one title to read.",
+      "Visit an independent bookstore or stock a neighborhood Little Free Library.",
+      "Carve out 20 cozy reading minutes every night this month."
+    ]
+  },
+  {
+    "id": "month_10_italian_heritage",
+    "name": "Italian-American Heritage Month",
+    "month": 10,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🍝",
+    "foundedYear": "1989",
+    "founderOrSponsor": "U.S. Congress & President George H. W. Bush",
+    "description": "Celebrates the culinary traditions, art, music, architecture, and civic contributions of Italian Americans.",
+    "history": "First proclaimed by Congress and President George H. W. Bush in 1989 to honor the heritage of over 17 million Americans of Italian descent.",
+    "celebrationIdeas": [
+      "Simmer an authentic Sunday ragù or make fresh handmade pasta.",
+      "Visit a family-owned Italian bakery for cannoli or sfogliatella.",
+      "Watch a classic Italian cinema masterpiece or explore Renaissance art."
+    ]
+  },
+  {
+    "id": "month_11_native_american",
+    "name": "Native American Heritage Month",
+    "month": 11,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🪶",
+    "foundedYear": "1990",
+    "founderOrSponsor": "President George H. W. Bush & U.S. Congress",
+    "description": "Honors the rich cultures, sovereign nations, languages, stewardship, and living contributions of Indigenous peoples across the Americas.",
+    "history": "Following decades of advocacy dating back to Seneca scholar Dr. Arthur C. Parker (1915), President George H. W. Bush approved a joint congressional resolution designating November 1990 as the first National American Indian Heritage Month.",
+    "celebrationIdeas": [
+      "Read books by Indigenous authors like Robin Wall Kimmerer, Louise Erdrich, or Tommy Orange.",
+      "Support Indigenous-owned businesses, artists, and culinary initiatives.",
+      "Visit a Native cultural center or explore the Smithsonian NMAI online."
+    ]
+  },
+  {
+    "id": "month_11_gratitude",
+    "name": "National Gratitude Month",
+    "month": 11,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "💛",
+    "foundedYear": "Modern Wellness Observance",
+    "founderOrSponsor": "Gratitude & Positive Psychology Advocates",
+    "description": "Invites practicing daily appreciation—noticing small joys and thanking the people who enrich our lives throughout November.",
+    "history": "Celebrated across November alongside Thanksgiving, National Gratitude Month draws on positive psychology research showing that brief daily gratitude habits measurably boost mood and resilience.",
+    "celebrationIdeas": [
+      "Jot down one specific thing you're grateful for every night in November.",
+      "Send an unexpected thank-you note to someone who helped you this year.",
+      "Share what you appreciate most about each person around the dinner table."
+    ]
+  },
+  {
+    "id": "month_11_peanut_butter",
+    "name": "National Peanut Butter Lovers' Month",
+    "month": 11,
+    "observanceType": "SPONSORED_DAY",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🥜",
+    "foundedYear": "1990",
+    "founderOrSponsor": "Southern Peanut Growers",
+    "description": "Celebrates creamy and crunchy peanut butter in cookies, savory noodles, smoothies, and classic PB&J sandwiches.",
+    "history": "Launched in 1990 by the Southern Peanut Growers association right after autumn peanut harvest season across Georgia, Alabama, and the Southeast.",
+    "celebrationIdeas": [
+      "Bake classic crisscross peanut butter cookies or chocolate-PB buckeyes.",
+      "Try savory West African peanut stew or Thai peanut noodles.",
+      "Donate jars of peanut butter to a local food pantry—it's one of their most requested items!"
+    ]
+  },
+  {
+    "id": "month_11_adopt_senior_pet",
+    "name": "Adopt a Senior Pet Month",
+    "month": 11,
+    "observanceType": "SPONSORED_DAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🐾",
+    "foundedYear": "2000s",
+    "founderOrSponsor": "ASPCA & Petfinder",
+    "description": "Spotlights sweet, calm older shelter dogs and cats who often get overlooked yet make deeply devoted companions.",
+    "history": "Co-sponsored by the ASPCA and Petfinder to help older shelter animals find loving retirement homes during November.",
+    "celebrationIdeas": [
+      "Share adoptable senior pets from your local animal shelter.",
+      "Donate cozy orthopedic pet beds or soft treats to a rescue group.",
+      "Give extra gentle TLC to any senior pets in your life."
+    ]
+  },
+  {
+    "id": "month_12_human_rights",
+    "name": "Universal Human Rights Month",
+    "month": 12,
+    "observanceType": "PUBLIC_HOLIDAY",
+    "category": "COMMUNITY_AND_HERITAGE",
+    "emoji": "🌍",
+    "foundedYear": "1948 (UDHR Adoption)",
+    "founderOrSponsor": "United Nations & Global Human Rights Organizations",
+    "description": "Commemorates the December 10, 1948 adoption of the Universal Declaration of Human Rights—promoting dignity, equality, and justice for all people.",
+    "history": "Drafted by a diverse international committee chaired by Eleanor Roosevelt and adopted by the UN General Assembly on December 10, 1948, the Universal Declaration of Human Rights inspired December's global month-long focus on compassion and justice.",
+    "celebrationIdeas": [
+      "Read the 30 brief articles of the Universal Declaration of Human Rights.",
+      "Support a local legal aid, refugee welcome, or human rights organization.",
+      "Practice empathy and stand up for fairness in everyday community spaces."
+    ]
+  },
+  {
+    "id": "month_12_santa_paws",
+    "name": "Operation Santa Paws (Dec 1–24)",
+    "month": 12,
+    "observanceType": "SPONSORED_DAY",
+    "category": "NATURE_AND_ANIMALS",
+    "emoji": "🐶",
+    "foundedYear": "2001",
+    "founderOrSponsor": "Justin Rudd & Community Action Team (Long Beach, CA)",
+    "description": "Annual holiday toy, treat, and blanket drive ensuring shelter dogs and cats feel loved during the holiday season.",
+    "history": "Founded in 2001 by animal advocate Justin Rudd in Long Beach, California and featured every December on National Day Calendar, Operation Santa Paws inspires communities nationwide to deliver holiday gifts to shelter animals from December 1 through Christmas Eve.",
+    "celebrationIdeas": [
+      "Drop off pet toys, blankets, or food at a local animal shelter before Dec 24.",
+      "Sponsor an adoption fee for a shelter dog or cat.",
+      "Invite friends or coworkers to chip in for a neighborhood shelter gift box."
+    ]
+  },
+  {
+    "id": "month_12_foreign_language",
+    "name": "Learn a Foreign Language Month",
+    "month": 12,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "ARTS_AND_CULTURE",
+    "emoji": "🗣️",
+    "foundedYear": "Annual Educational Observance",
+    "founderOrSponsor": "Language Educators & National Day Calendar",
+    "description": "Encourages picking up greetings, holiday wishes, and everyday phrases in a new language during December.",
+    "history": "Highlighted every December on National Day Calendar, Learn a Foreign Language Month invites curious learners to bridge cultures—whether by learning how to say 'Happy Holidays' in ten languages or starting a daily 5-minute language streak.",
+    "celebrationIdeas": [
+      "Learn how to say 'Hello,' 'Thank you,' and 'Happy Holidays' in five new languages.",
+      "Watch a foreign-language film with subtitles or listen to an international playlist.",
+      "Try a 10-minute beginner lesson in a language you'd love to travel with."
+    ]
+  },
+  {
+    "id": "month_12_safe_toys",
+    "name": "Safe Toys and Gifts Month",
+    "month": 12,
+    "observanceType": "SPONSORED_DAY",
+    "category": "HEALTH_AND_WELLNESS",
+    "emoji": "🧸",
+    "foundedYear": "1990s",
+    "founderOrSponsor": "Prevent Blindness & Child Safety Organizations",
+    "description": "Reminds holiday shoppers to choose age-appropriate, durable, non-toxic toys so every child enjoys safe holiday play.",
+    "history": "Sponsored annually in December by Prevent Blindness and pediatric safety advocates to help families pick thoughtful, age-safe gifts while shopping for the holidays.",
+    "celebrationIdeas": [
+      "Check recommended age labels and sturdy construction when choosing gifts for kids.",
+      "Pair bikes, scooters, or skates with a properly fitted helmet.",
+      "Donate brand-new, safe toys to a local Toys for Tots or children's hospital drive."
+    ]
+  },
+  {
+    "id": "month_12_bingo",
+    "name": "Bingo's Birthday Month",
+    "month": 12,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "FUN_AND_QUIRKY",
+    "emoji": "🎱",
+    "foundedYear": "1929 (Edwin S. Lowe)",
+    "founderOrSponsor": "Board Game Historians & National Day Calendar",
+    "description": "Celebrates the classic community game that traces back to 16th-century Italy and got its famous name in December 1929!",
+    "history": "In December 1929, toy salesman Edwin S. Lowe watched carnival players cover cards with dried beans in 'Beano'—until an excited winner accidentally yelled 'Bingo!' Lowe partnered with Columbia mathematician Carl Leffler to create 6,000 unique Bingo cards, launching a global favorite.",
+    "celebrationIdeas": [
+      "Host a playful holiday Bingo game night with small prizes or treats.",
+      "Create a custom family-tradition Bingo card for a holiday gathering.",
+      "Attend a local community-center or charity Bingo evening."
+    ]
+  },
+  {
+    "id": "month_12_root_veg",
+    "name": "Root Vegetables & Exotic Fruit Month",
+    "month": 12,
+    "observanceType": "CULTURAL_AND_FUN",
+    "category": "FOOD_AND_DRINK",
+    "emoji": "🥕",
+    "foundedYear": "Annual Culinary Observance",
+    "founderOrSponsor": "Produce Growers & National Day Calendar",
+    "description": "Celebrates hearty winter root veggies (parsnips, sweet potatoes, beets, turnips) alongside bright winter exotic fruits like pomegranates, persimmons, and starfruit.",
+    "history": "Featured on National Day Calendar every December, this culinary month celebrates seasonal winter produce that adds earthy warmth and jewel-toned color to holiday tables.",
+    "celebrationIdeas": [
+      "Roast a colorful sheet pan of rainbow carrots, parsnips, and beets with rosemary and maple syrup.",
+      "Pick up one exotic fruit you rarely buy—like persimmon, dragon fruit, or pomelo—and taste-test it.",
+      "Top winter salads with ruby pomegranate arils and toasted walnuts."
+    ]
+  }
+]
